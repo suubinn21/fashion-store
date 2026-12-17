@@ -1,0 +1,20 @@
+{
+    "name": "fashion-store/web",
+    "description": "Fashion Store — Native PHP MVC Single-Store Online Fashion E-commerce System",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Core/helpers.php"
+        ]
+    }
+}

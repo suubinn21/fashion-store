@@ -1,0 +1,10 @@
+/vendor/
+/.env
+/storage/logs/*.log
+/storage/cache/*
+!/storage/cache/.gitkeep
+/storage/temp/*
+/storage/backups/*.sql
+/storage/backups/*.gz
+/public/uploads/*
+.DS_Store
